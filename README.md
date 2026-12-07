@@ -146,3 +146,8 @@ datquocdinh.mechatronics@gmail.com · [LinkedIn](https://www.linkedin.com/in/din
 *Tóm tắt (VI): Đồ án Cơ điện tử — mô hình hoá cánh tay robot 3 bậc tự do, so sánh 4 bộ điều khiển PID,
 Fuzzy-PID, CTC và LQR (hệ số tối ưu bằng GA) qua 5 kịch bản mô phỏng trong Simulink. Hình và chú thích
 trong thư mục kết quả dùng tiếng Việt.*
+
+## License & use
+
+© 2026 Dinh Quoc Dat. All rights reserved. This is a graded course project at HCMUTE: you may read the code
+and cite it, but please do not copy, reuse or submit it as your own work. For any other use, contact the author.
